@@ -1,0 +1,5 @@
+https://www.google.com
+https://www.github.com
+https://not-a-real-domain-12345.com
+https://httpbin.org/status/404
+https://httpbin.org/status/500
